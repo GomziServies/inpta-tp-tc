@@ -43,7 +43,7 @@ function Footer() {
                 Sumul dairy road, Katargam, Surat-395004
               </p>
               <p className="mb-2">
-                <i className="fa fa-phone-alt me-3"></i>+91 63540 51487
+                <i className="fa fa-phone-alt me-3"></i>+91 88668 42520
               </p>
               <p className="mb-2">
                 <i className="fa fa-envelope me-3"></i>
